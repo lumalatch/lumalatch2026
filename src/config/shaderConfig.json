@@ -1,0 +1,10 @@
+{
+  "background": "#050505",
+  "emissionColor": "#B4FFC8",
+  "wavelength": 520.4,
+  "roughness": 0.8,
+  "metalness": 0.05,
+  "grainIntensity": 0.15,
+  "bloomStrength": 1.5,
+  "filmNoise": true
+}

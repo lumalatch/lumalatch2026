@@ -1,0 +1,11 @@
+{
+  "system_identity": { "brand_name": "Luma Latch", "nomenclature": "Passive Photoluminescent Restraint System" },
+  "optical_physics": {
+    "primary_wavelength": { "value": "520.4nm", "hex": "#33FF57" },
+    "neutral_base": { "hex": "#050505" },
+    "luminance_standard": { "value": 300, "unit": "mcd/m^2" }
+  },
+  "material_properties": {
+    "webbing_base": { "composition": "High-tenacity Nylon 6-6", "roughness": 0.8, "metalness": 0.05 }
+  }
+}

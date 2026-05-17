@@ -1,0 +1,17 @@
+{
+  "core": [
+    "react",
+    "react-dom",
+    "vite"
+  ],
+  "motion": [
+    "gsap",
+    "framer-motion",
+    "@studio-freight/lenis"
+  ],
+  "3d": [
+    "three",
+    "@react-three/fiber",
+    "@react-three/drei"
+  ]
+}

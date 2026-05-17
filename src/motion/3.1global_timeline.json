@@ -1,0 +1,123 @@
+{
+"metadata": {
+"app_id": "luma_latch_forensic_v1",
+"global_config": {
+"environment_color": "#050505",
+"primary_wavelength": "520nm",
+"easing": "cubic-bezier(0.25,1,0.5,1)",
+"transition_range_ms": [800, 1200]
+}
+},
+"timeline": [
+{
+"progress": 0,
+"state": "IDLE_HERO",
+"camera": {
+"position": { "x": 0, "y": 0, "z": 15 },
+"target": { "x": 0, "y": 0, "z": 0 },
+"fov": 24
+},
+"lighting": {
+"sss_intensity": 0.4,
+"surface_luminance_mcd": 300,
+"secondary_bounce_suppression": 1.0
+},
+"ui": {
+"opacity": 1.0,
+"label": "LUMA_LATCH_AECV_2026"
+},
+"flags": {
+"macro_render": true,
+"micro_crystalline": false
+}
+},
+{
+"progress": 25,
+"state": "ASYMMETRIC_OBLIQUE",
+"camera": {
+"position": { "x": -8.5, "y": 4.2, "z": 12 },
+"target": { "x": 1.2, "y": -0.5, "z": 0 },
+"fov": 35
+},
+"lighting": {
+"sss_intensity": 0.65,
+"surface_luminance_mcd": 450,
+"secondary_bounce_suppression": 1.0
+},
+"ui": {
+"opacity": 0.3,
+"label": "HERRINGBONE_TWILL_FORENSICS"
+},
+"flags": {
+"macro_render": true,
+"micro_crystalline": false
+}
+},
+{
+"progress": 50,
+"state": "MACRO_WEAVE_PENETRATION",
+"camera": {
+"position": { "x": 2.1, "y": -1.8, "z": 4.5 },
+"target": { "x": 0, "y": 0, "z": 0 },
+"fov": 60
+},
+"lighting": {
+"sss_intensity": 0.8,
+"surface_luminance_mcd": 650,
+"secondary_bounce_suppression": 1.0
+},
+"ui": {
+"opacity": 0.0,
+"label": "SCALE_01_THREAD_OCCLUSION"
+},
+"flags": {
+"macro_render": true,
+"micro_crystalline": false
+}
+},
+{
+"progress": 75,
+"state": "MICRO_CRYSTALLINE_SHARD",
+"camera": {
+"position": { "x": 0.05, "y": 0.02, "z": 0.5 },
+"target": { "x": 0, "y": 0, "z": 0 },
+"fov": 100
+},
+"lighting": {
+"sss_intensity": 1.0,
+"surface_luminance_mcd": 600,
+"secondary_bounce_suppression": 1.0
+},
+"ui": {
+"opacity": 0.5,
+"label": "SRAL2O4_PHASE_ISOLATION"
+},
+"flags": {
+"macro_render": false,
+"micro_crystalline": true
+}
+},
+{
+"progress": 100,
+"state": "FORENSIC_VOID_EXIT",
+"camera": {
+"position": { "x": 12, "y": -8, "z": 20 },
+"target": { "x": -5, "y": 2, "z": -2 },
+"fov": 24
+},
+"lighting": {
+"sss_intensity": 0.3,
+"surface_luminance_mcd": 300,
+"secondary_bounce_suppression": 1.0
+},
+"ui": {
+"opacity": 1.0,
+"label": "SYSTEM_CHECK_COMPLETE"
+},
+"flags": {
+"macro_render": true,
+"micro_crystalline": false
+}
+}
+]
+}

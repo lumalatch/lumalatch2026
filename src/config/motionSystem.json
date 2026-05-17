@@ -1,0 +1,20 @@
+{
+  "scroll": {
+    "type": "sticky_reveal",
+    "snap": true
+  },
+  "parallax": {
+    "depth": "high",
+    "layers": 5
+  },
+  "camera": {
+    "mode": "spline",
+    "damping": 0.08
+  },
+  "revealSequence": [
+    "headline",
+    "subheadline",
+    "model",
+    "cta"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "system_metadata": {
+    "environment_void_hex": "#050505",
+    "primary_wavelength_nm": 520,
+    "target_luminance_mcd_m2": 300,
+    "render_engine_logic": "Octane Physics / R3F ShaderMaterial",
+    "material_base": "8-shaft herringbone twill weave"
+  },
+  "cursor_physics": {
+    "type": "caged_volumetric_point_light",
+    "collision_geometry": "spherical_mask",
+    "emission_source": "SrAl2O4_crystalline_shard_simulation",
+    "attenuation_model": "inverse_square_clamped",
+    "occlusion_factor": 1.0
+  },
+  "interaction_zones": [
+    {
+      "id": "proximal_trigger_field",
+      "radius_mm": 50.0,
+      "falloff_curve": "power_4_inverse",
+      "response_types": {
+        "glow_amplification": {
+          "parameter": "uSSSIntensity",
+          "baseline": 0.2,
+          "peak": 1.0,
+          "description": "Increases 520nm SSS phase density within weave gaps"
+        },
+        "light_occlusion_variation": {
+          "parameter": "uThreadShadowOpacity",
+          "behavior": "physical_shadow_sharpening",
+          "description": "Shadows cast by 3D threads become high-contrast as light enters the V-gap"
+        }
+      }
+    },
+    {
+      "id": "micro_displacement_field",
+      "radius_mm": 15.0,
+      "falloff_curve": "gaussian_narrow",
+      "response_types": {
+        "micro_displacement": {
+          "parameter": "uNormalMapDistortion",
+          "amplitude_microns": 250,
+          "description": "Simulates physical thread compression under light-pressure proxy"
+        },
+        "grain_shift": {
+          "parameter": "uScotopicNoiseScale",
+          "frequency_delta": 1.45,
+          "description": "ISO 0.03 texture granularity shifts toward forensic high-definition"
+        }
+      }
+    }
+  ],
+  "optical_laws": {
+    "the_occlusion_law": {
+      "opacity": 1.0,
+      "material": "Matte Charcoal Nylon 6-6",
+      "effect": "Complete blocking of light behind thread geometry"
+    },
+    "the_constellation_law": {
+      "mask_geometry": "herringbone_v_gap",
+      "bleeding_behavior": "diffuse_sss_leak",
+      "clipping": "hard_edge_thread_profile"
+    }
+  },
+  "shader_uniforms": {
+    "uLightPos": "vec3(cursor_world_pos)",
+    "uWavelength": 520.0,
+    "uFalloffExponent": 2.0,
+    "uSubsurfaceScattering": "sampler2D(sss_phase_function)",
+    "uSurfaceRoughness": 0.8
+  }
+}

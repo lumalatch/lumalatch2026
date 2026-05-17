@@ -1,0 +1,27 @@
+{
+  "identity": {
+    "style": "forensic_cinematic_luxury",
+    "emotion": {
+      "luxury": 9,
+      "futurism": 10,
+      "trust": 9
+    }
+  },
+  "grid": {
+    "columns": 12,
+    "gutters": 24,
+    "margins": 80,
+    "asymmetry": 0.85
+  },
+  "motion": {
+    "energy": 85,
+    "durationMin": 800,
+    "durationMax": 1200,
+    "easing": "cubic-bezier(0.25,1,0.5,1)"
+  },
+  "colors": {
+    "background": "#050505",
+    "primary": "#B4FFC8",
+    "secondary": "#FFFFFF"
+  }
+}

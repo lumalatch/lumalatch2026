@@ -1,0 +1,27 @@
+{
+  "hero": {
+    "headline": "LIGHT, EVOLVED.",
+    "subheadline": "A physical solid trapped within the weave. 520.4nm emerald light meets the scotopic void.",
+    "cta_primary": "Engage the Core",
+    "cta_secondary": "How it works"
+  },
+  "app_interaction": {
+    "onboarding_header": "Welcome to the Void",
+    "action_button": "Calibrate Weave",
+    "status_note": "System active. The 520.4nm emission is currently holding at 300 mcd/m². No external power required."
+  },
+  "technical_specifications": {
+    "matrix": {
+      "label": "Photonic Matrix",
+      "value": "Strontium aluminate crystals molecularly integrated into Nylon 6-6."
+    },
+    "luminance": {
+      "label": "Luminance Standard",
+      "value": "A consistent 300 mcd/m² output for passive compliance."
+    },
+    "physics": {
+      "label": "Optical Physics",
+      "value": "Volumetric subsurface scattering (SSS) ensures the light has mass and depth."
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "maxInitialJS": "250kb",
+  "targetFPS": 60,
+  "maxDrawCalls": 150,
+  "lazyLoadModels": true,
+  "useCompressedTextures": true
+}

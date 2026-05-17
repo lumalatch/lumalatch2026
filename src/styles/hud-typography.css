@@ -1,0 +1,58 @@
+/* ==========================================================================
+   LUMA LATCH OFFICIAL HUD TYPOGRAPHIC MANIFEST
+   Style Guide: Forensic Clinical Dark Mode
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500&display=swap');
+
+:root {
+  /* Spectral Color Constants */
+  --emerald-lime-core: #B4FFC8; /* 520.4nm Scotopic Peak */
+  --matte-dark-gray: #111111;    /* Non-Reflective Base Canvas */
+  --clinical-white: #F5F5F5;     /* Pure Optical Readout Text */
+  
+  /* Layout Metrics */
+  --hud-letter-spacing: 0.18em;
+  --chamfer-clip-angle: 45deg;
+}
+
+/* Base Terminal Text Defaults */
+body {
+  background-color: var(--matte-dark-gray);
+  color: var(--clinical-white);
+  font-family: 'JetBrains Mono', 'SF Mono', monospace;
+  -webkit-font-smoothing: antialiased;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+/* Micro-Label Grid Structure */
+.hud-telemetry-ticker {
+  position: fixed;
+  font-size: 10px;
+  font-weight: 300;
+  text-transform: lowercase;
+  letter-spacing: var(--hud-letter-spacing);
+  color: var(--clinical-white);
+  opacity: 0.45;
+  z-index: 100;
+  pointer-events: none;
+  mix-blend-mode: difference;
+}
+
+.hud-ticker-top-left     { top: 24px; left: 24px; }
+.hud-ticker-bottom-left  { bottom: 24px; left: 24px; }
+.hud-ticker-bottom-right { bottom: 24px; right: 24px; }
+
+/* 520.4nm Spectral Peak Highlighting */
+.spectral-readout-active {
+  color: var(--emerald-lime-core);
+  text-shadow: 0 0 1px rgba(180, 255, 200, 0.2);
+}
+
+/* Oblique Structural Layout Framing (Quality #8) */
+.shear-container-45 {
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 20px), calc(100% - 20px) 100%, 0 100%);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  background: #050505;
+}

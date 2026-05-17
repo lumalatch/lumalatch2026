@@ -1,0 +1,9 @@
+{
+  "rules": {
+    "noPlaceholders": true,
+    "noInlineStyles": true,
+    "typescriptPreferred": true,
+    "responsiveRequired": true,
+    "accessibilityRequired": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "document_reference": "LL-SPEC-MANIFEST-v1",
+  "security_class": "FORENSIC_TECHNICAL_OPEN_ACCESS",
+  "copy_nodes": {
+    "hero": {
+      "headline": "luma latch // passive photoluminescent restraint infrastructure",
+      "subtext": "molecularly integrated 8-shaft herringbone twill architecture optimized for human scotopic sensitivity metrics."
+    },
+    "glow_reveal": {
+      "technical_label": "sys.ref // fmvss-209-lab-test",
+      "occlusion_status": "anisotropic matrix occlusion: 100% opaque"
+    },
+    "material_science": {
+      "composition": "high-tenacity nylon 6-6 framework",
+      "excitation_profile": "host crystal matrix: sral2o4 mechanical phosphorescence",
+      "load_limit": "structural breakout load capacity: 30kn"
+    }
+  }
+}

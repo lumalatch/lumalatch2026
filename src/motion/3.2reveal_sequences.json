@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "system": "Luma Latch Forensic Cinematic UI",
+    "motion_energy": 85,
+    "aesthetic_guidelines": [
+      "Extreme negative space (#050505)",
+      "Zero ambient light",
+      "Silhouette-mapped typography",
+      "No HUD artifacts"
+    ]
+  },
+  "hero": {
+    "entry_animation": "Vertical translation from sub-black; Y: 40px to 0px; Scale: 1.05 to 1.0",
+    "stagger_timing": 0.08,
+    "exit_transition": "Linear opacity decay with 0.02s Gaussian blur increase",
+    "reveal_logic": {
+      "stage_1_structural": "Occlusion mapping of the 8-shaft herringbone silhouette via 520nm SSS bleed.",
+      "stage_2_identification": "Primary technical designation 'LL-V-2026' aligns to the 'V' weave apex.",
+      "stage_3_verification": "Metadata injection: Batch ID and Material Density (ISO 0.03 scotopic validation)."
+    }
+  },
+  "molecular_breakdown": {
+    "entry_animation": "Micro-jitter expansion (simulating crystalline growth); Opacity: 0 to 1 via stepped-ease.",
+    "stagger_timing": 0.04,
+    "exit_transition": "Instantaneous snap to null; 0ms duration.",
+    "reveal_logic": {
+      "stage_1_core": "Isolate SrAl₂O₄ shards within the fiber cross-section.",
+      "stage_2_excitation": "Calculation of photon emission (300 mcd/m²) visualized as jagged vector paths.",
+      "stage_3_thermal": "Subsurface scattering depth metrics (z-axis depth map of the weave gap)."
+    }
+  },
+  "technical_specs": {
+    "entry_animation": "Typewriter-style injection following the curvature of the 100mm Macro lens distortion profile.",
+    "stagger_timing": 0.12,
+    "exit_transition": "Vertical scan-line wipe (top to bottom).",
+    "reveal_logic": {
+      "stage_1_tensile": "Static load capacity and 'High-tenacity Nylon 6-6' verification data.",
+      "stage_2_optical": "Refractive indices and Fresnel falloff values for the emerald-lime light source.",
+      "stage_3_certification": "AEC-V-2026-03 compliance stamps rendered as high-contrast matte overlays."
+    }
+  },
+  "narrative_benefit": {
+    "entry_animation": "Soft-mask expansion along the 'V' shaped light-path gaps.",
+    "stagger_timing": 0.15,
+    "exit_transition": "Flicker-out; simulating loss of excitation source.",
+    "reveal_logic": {
+      "stage_1_problem": "Simulated low-visibility cabin environment (#050505 scotopic void).",
+      "stage_2_intervention": "Passive photoluminescent activation; weave-pattern recognition at 2 meters.",
+      "stage_3_outcome": "Clinical safety acquisition; tactile latching confirmation (300ms verification)."
+    }
+  }
+}

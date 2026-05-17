@@ -1,0 +1,61 @@
+{
+  "project_metadata": {
+    "system_id": "LUMA_LATCH_FLAGSHIP_V1",
+    "aesthetic_protocol": "FORENSIC_VOLUMETRIC_LUXURY",
+    "scotopic_target_wavelength": "520.4nm",
+    "base_chroma_hex": "#B4FFC8"
+  },
+  "kinetic_scroll_engine": {
+    "driver": "lenis-scroll",
+    "damping": 0.82,
+    "elasticity": 0.15,
+    "mass_mapping": {
+      "nominal_state": { "tension_kn": 1.0, "lerp_factor": 0.12 },
+      "dynamic_loading_state": { "tension_kn": 15.0, "lerp_factor": 0.04 },
+      "catastrophic_peak_state": { "tension_kn": 30.0, "lerp_factor": 0.01 }
+    }
+  },
+  "webgl_shader_pipeline": {
+    "vertex_transform": {
+      "lens_distortion_multiplier": 0.035,
+      "warp_weft_displacement_matrix": [1.02, 0.00, 0.00, 1.02]
+    },
+    "fragment_phosphor_decay": {
+      "decay_law": "hyperbolic_power_law",
+      "host_matrix_density_g_cm3": 3.559,
+      "trap_depth_ev": { "min": 0.40, "max": 0.65 },
+      "luminance_curve_mapping": {
+        "t_0_charge": { "lux": 1000.0, "mcd_m2": 3000.0 },
+        "t_10_min": { "lux": 0.0, "mcd_m2": 150.0 },
+        "t_240_min": { "lux": 0.0, "mcd_m2": 30.0 },
+        "t_480_min": { "lux": 0.0, "mcd_m2": 3.0 }
+      },
+      "anisotropic_scatter": {
+        "lambertian_occlusion_factor": 0.45,
+        "weave_angle_cutoff_deg": 45.0
+      }
+    }
+  },
+  "interface_choreography": {
+    "viewport_states": [
+      {
+        "id": "01_INERT_GROUND_STATE",
+        "scroll_range": [0.0, 0.25],
+        "camera_path": { "x": 0.0, "y": 0.0, "z": 5.0, "fov": 45 },
+        "hud_telemetry_label": "SYS.REF: FMVSS-209-LAB-TEST"
+      },
+      {
+        "id": "02_EXCITATION_PULSE",
+        "scroll_range": [0.26, 0.55],
+        "camera_path": { "x": 1.2, "y": -0.4, "z": 2.1, "fov": 32 },
+        "hud_telemetry_label": "SPECTRAL_PEAK: 520.4nm [ACTIVE_CHARGE]"
+      },
+      {
+        "id": "03_VOLUMETRIC_DECAY_DETECTION",
+        "scroll_range": [0.56, 1.00],
+        "camera_path": { "x": -0.8, "y": 0.1, "z": 1.0, "fov": 24 },
+        "hud_telemetry_label": "HYPERBOLIC_AFTERGLOW_DECAY // L≤3.0 mcd/m²"
+      }
+    ]
+  }
+}

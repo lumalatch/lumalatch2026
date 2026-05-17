@@ -1,0 +1,126 @@
+{
+  "system_metadata": {
+    "target_framework": "GSAP 3.x / ScrollTrigger",
+    "architecture": "Sticky-Reveal / Linear Progression",
+    "total_scroll_range_vh": 800,
+    "global_ease": "none",
+    "global_snap": {
+      "snapTo": [0.0, 0.2, 0.45, 0.75, 1.0],
+      "duration": { "min": 0.2, "max": 0.5 },
+      "delay": 0.1,
+      "ease": "power2.inOut"
+    }
+  },
+  "dynamics": {
+    "motion_grain_modulation": {
+      "input": "scroll_velocity",
+      "output_target": "ISO_noise_shader_intensity",
+      "mapping": {
+        "min_velocity": 0,
+        "max_velocity": 3000,
+        "noise_range": [0.03, 0.12],
+        "parameter": "ISO_scotopic_texture_grain"
+      }
+    }
+  },
+  "zones": [
+    {
+      "id": "zone_01_macro_structure",
+      "label": "8-Shaft Herringbone Initialization",
+      "activation_window": [0.0, 0.2],
+      "camera_state": {
+        "lens_geometry": "100mm Macro",
+        "position": { "x": 0, "y": 0, "z": 50 },
+        "target": { "x": 0, "y": 0, "z": 0 },
+        "fov": 15
+      },
+      "animations": [
+        {
+          "target": "textile_mesh",
+          "property": "albedo_reflectance",
+          "range": [0.01, 0.05],
+          "ease": "power1.out"
+        },
+        {
+          "target": "directional_light_01",
+          "property": "luminance_mcd_m2",
+          "range": [0, 300],
+          "trigger_point": 0.05
+        }
+      ]
+    },
+    {
+      "id": "zone_02_volumetric_occlusion",
+      "label": "Shadow Depth & Physical Blocking",
+      "activation_window": [0.21, 0.45],
+      "camera_state": {
+        "lens_geometry": "100mm Macro",
+        "position": { "x": 15, "y": -5, "z": 40 },
+        "target": { "x": 0, "y": 0, "z": 0 },
+        "fov": 12
+      },
+      "animations": [
+        {
+          "target": "secondary_bounce_suppression",
+          "property": "intensity",
+          "range": [1.0, 0.0],
+          "note": "Enforce Pure Black Shadows"
+        },
+        {
+          "target": "weave_threads",
+          "property": "micro_surface_roughness",
+          "range": [0.8, 0.8],
+          "note": "Maintain Matte Charcoal Integrity"
+        }
+      ]
+    },
+    {
+      "id": "zone_03_crystalline_reveal",
+      "label": "SrAl2O4 Shard Activation",
+      "activation_window": [0.46, 0.75],
+      "camera_state": {
+        "lens_geometry": "Macro Probe",
+        "position": { "x": 2, "y": 2, "z": 5 },
+        "target": { "x": 0, "y": 0, "z": 0 },
+        "fov": 45
+      },
+      "animations": [
+        {
+          "target": "internal_shards",
+          "property": "sss_520nm_phase",
+          "range": [0, 1.0],
+          "trigger_point": 0.5
+        },
+        {
+          "target": "v_fleck_luminance",
+          "property": "emission_intensity",
+          "range": [0, 650],
+          "ease": "none"
+        }
+      ]
+    },
+    {
+      "id": "zone_04_forensic_overview",
+      "label": "Full Scale Material Science",
+      "activation_window": [0.76, 1.0],
+      "camera_state": {
+        "lens_geometry": "24mm Architectural",
+        "position": { "x": 0, "y": 0, "z": 150 },
+        "target": { "x": 0, "y": 0, "z": 0 },
+        "fov": 60
+      },
+      "animations": [
+        {
+          "target": "global_environment",
+          "property": "background_hex",
+          "value": "#050505"
+        },
+        {
+          "target": "render_pass",
+          "property": "caustic_refraction_multiplier",
+          "range": [0, 1.5]
+        }
+      ]
+    }
+  ]
+}

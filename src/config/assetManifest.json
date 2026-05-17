@@ -1,0 +1,11 @@
+{
+  "logos": [
+    "/assets/logos/logo.svg"
+  ],
+  "models": [
+    "/assets/models/hero.glb"
+  ],
+  "textures": [
+    "/assets/textures/herringbone.webp"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "sections": [
+    "Hero",
+    "MolecularBreakdown",
+    "TechnicalSpecs",
+    "NarrativeBenefit",
+    "CTA"
+  ],
+  "sharedComponents": [
+    "SectionContainer",
+    "RevealText",
+    "VolumetricCanvas",
+    "ScotopicBackground"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "legal_company_name": "Luma Latch Inc.",
+  "brand_name": "Luma Latch",
+  "product_nomenclature": "Luma Latch Photoluminescent Restraint System",
+  "founder": "Shiva Karimi-Busheri",
+  "origin_jurisdiction": "Edmonton, Alberta, Canada",
+  "support_email": "Lumalatch.cloud@gmail.com",
+  "social_accounts": {
+    "x": "https://x.com/lumalatch",
+    "linkedin": "https://linkedin.com/company/lumalatch"
+  },
+  "privacy_terms_baseline": "Governed under the laws of Alberta, Canada. Passive compliance safety systems data privacy standard compliance.",
+  "final_product_claims": [
+    "Passive photoluminescent automotive restraint system utilizing molecularly integrated strontium aluminate phosphorescence.",
+    "Zero-power, zero-cabling emission architecture leveraging human scotopic sensitivity optimization."
+  ]
+}

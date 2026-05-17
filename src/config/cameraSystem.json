@@ -1,0 +1,12 @@
+{
+  "heroCamera": {
+    "fov": 35,
+    "position": [0, 0, 6]
+  },
+  "transitions": {
+    "macroToMicro": {
+      "duration": 2.4,
+      "curve": "spline"
+    }
+  }
+}

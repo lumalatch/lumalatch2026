@@ -1,0 +1,70 @@
+{
+  "project": "LUMA LATCH™ Official Web Flagship",
+  "system_id": "LL_CORE_CHOREOGRAPHY_2026",
+  "global_settings": {
+    "scotopic_void_albedo": "#050505",
+    "spectral_peak_hex": "#B4FFC8",
+    "micro_roughness": 0.80,
+    "matte_reflectance": 0.05,
+    "base_lerp_factor": 0.12,
+    "breakout_torque_macro": 0.04
+  },
+  "viewports": [
+    {
+      "section_id": "hero",
+      "trigger_anchor": "#hero",
+      "pinning": false,
+      "timeline_vectors": {
+        "mesh_y_parallax_range": [-15, 15],
+        "mesh_z_rotation_range": [-2, 2],
+        "mesh_scale_bounds": [0.92, 1.08]
+      }
+    },
+    {
+      "section_id": "glow-reveal",
+      "trigger_anchor": "#glow-reveal",
+      "pinning": true,
+      "scroll_depth_height": "400vh",
+      "occlusion_law_steps": [
+        { "progress": 0.00, "u_scroll_velocity_coefficient": 0.0, "luminance_mcd": 0.0, "state": "UNEXCITED_MATTE_BLACK" },
+        { "progress": 0.20, "u_scroll_velocity_coefficient": 0.2, "luminance_mcd": 0.0, "state": "VALLEY_FLECK_EMERGENCE" },
+        { "progress": 0.45, "u_scroll_velocity_coefficient": 0.55, "luminance_mcd": 300.0, "state": "ANISOTROPIC_SSS_ACTIVATION" },
+        { "progress": 0.70, "u_scroll_velocity_coefficient": 0.9, "luminance_mcd": 1800.0, "state": "STRUCTURED_CAGED_EMISSION" },
+        { "progress": 1.00, "u_scroll_velocity_coefficient": 1.0, "luminance_mcd": 3000.0, "state": "MAXIMUM_COMPLIANCE_SATURATION" }
+      ]
+    },
+    {
+      "section_id": "brand-identity",
+      "trigger_anchor": "#brand-identity",
+      "pinning": false,
+      "orthographic_matrices": {
+        "horizontal_snap_delta_x": [-100, 0],
+        "3d_tilt_perspective": 1200,
+        "rotation_y_bounds": [-12, 12],
+        "rotation_x_bounds": [-8, 8]
+      }
+    },
+    {
+      "section_id": "material-science",
+      "trigger_anchor": "#material-science",
+      "pinning": true,
+      "scroll_depth_height": "250vh",
+      "macro_lens_distortion": {
+        "scale_bounds": [1.0, 1.25],
+        "barrel_k_coefficient": -0.035,
+        "focal_depth_clipping_mm": [0.1, 5.0]
+      }
+    },
+    {
+      "section_id": "applications",
+      "trigger_anchor": "#applications",
+      "pinning": false,
+      "haptic_physics": {
+        "stacked_reveal_stagger": 0.15,
+        "y_displacement_pixels": 120,
+        "shear_angle_rotation": 8,
+        "sub_bass_node_frequency_hz": 48.0
+      }
+    }
+  ]
+}
